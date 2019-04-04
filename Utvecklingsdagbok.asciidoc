@@ -1,0 +1,5 @@
+Welcome to the slutprojektvt19webbserver wiki!
+
+2019-04-14
+Idag började jag med projektet och gjorde färdigt ER-diagrammet. Hade lite problem med detta då jag hade glömt av hur det faktiskt skulle se ut men det löste jag genom vår käre vän google och mr Oscar. Jag började även skriva på min login sida men hann inte riktigt klart där tyvärr. Hade problem här i början med att använda MVC arkitekturen vilket jag inte var särskilt van med så det ska jag titta på nästa lektion tillsammans med att göra klart resterna av login-funktionen. Ska även nästa gång påbörja registrera funktionen samt titta på det sista diagrammet och försöka göra färdigt det, om jag hinner. Ska även börja med att testa databasen då denna inte är super up to date.
+Frid Ut! 
