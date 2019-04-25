@@ -3,3 +3,14 @@ Welcome to the slutprojektvt19webbserver wiki!
 2019-04-14
 Idag började jag med projektet och gjorde färdigt ER-diagrammet. Hade lite problem med detta då jag hade glömt av hur det faktiskt skulle se ut men det löste jag genom vår käre vän google och mr Oscar. Jag började även skriva på min login sida men hann inte riktigt klart där tyvärr. Hade problem här i början med att använda MVC arkitekturen vilket jag inte var särskilt van med så det ska jag titta på nästa lektion tillsammans med att göra klart resterna av login-funktionen. Ska även nästa gång påbörja registrera funktionen samt titta på det sista diagrammet och försöka göra färdigt det, om jag hinner. Ska även börja med att testa databasen då denna inte är super up to date.
 Frid Ut! 
+
+2019-04-25
+Vad gick bra?
+Det som gick bra idag var att jag är helt färdig med loginsystemet och validering osv där så ska påbörja post och att skapa inlägg. Eftersom Solen sken och vädret var fint så blev det jävligt bra om jag får säga det själv, har använt mig av hashade lösenord vilket gör sidan mer säker så det är gööött. 
+
+Vilka problem stötte jag på?
+Eftersom jag lite smått påbörjade post och inläggssytemet så fundera jag ett tag på hur jag skulle lägga in bilder som post, vet dock fortfarande inte hur jag gör detta samt om jag behöver lägga in dessa. Hade även lite problem med länkandet mellan funktionerna i app.rb samt functions.rb men detta löste sig i och med att jag bara hade glömt av hur man faktiskt länkade hur man gjorde det. 
+
+Vad ska jag gö nästa gång? 
+Nästa gång ska jag göra inläggsposten och eventuellt, om jag har tid, upvote och downvote på inläggen. Eftersom jag påbörjat inläggshejsansvejsan så borde detta göra att jag enklare kan komma igång och om jag även sitter lite hemma så skulle även detta kunna göra att jag gör färdigt ett. 
+Gött väder idag! 
