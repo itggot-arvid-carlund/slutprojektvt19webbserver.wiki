@@ -9,8 +9,8 @@ Vad gick bra?
 Det som gick bra idag var att jag är helt färdig med loginsystemet och validering osv där så ska påbörja post och att skapa inlägg. Eftersom Solen sken och vädret var fint så blev det jävligt bra om jag får säga det själv, har använt mig av hashade lösenord vilket gör sidan mer säker så det är gööött. 
 
 Vilka problem stötte jag på?
-Eftersom jag lite smått påbörjade post och inläggssytemet så fundera jag ett tag på hur jag skulle lägga in bilder som post, vet dock fortfarande inte hur jag gör detta samt om jag behöver lägga in dessa. Hade även lite problem med länkandet mellan funktionerna i app.rb samt functions.rb men detta löste sig i och med att jag bara hade glömt av hur man faktiskt länkade hur man gjorde det. 
-
+Eftersom jag lite smått påbörjade post och inläggssytemet så fundera jag ett tag på hur jag skulle lägga in bilder som post, vet dock fortfarande inte hur jag gör detta samt om jag behöver lägga in dessa. Hade även lite problem med länkandet mellan funktionerna i app.rb samt functions.rb men detta löste sig i och med att jag bara hade glömt av hur man faktiskt länkade hur man gjorde det. Hade även länkat lite fel till databasen vilket tog ett långt tag att lösa men det var bara att jag hade skrivit user och inte users som det skulle ha varit sen tidigare.   
+ 
 Vad ska jag gö nästa gång? 
 Nästa gång ska jag göra inläggsposten och eventuellt, om jag har tid, upvote och downvote på inläggen. Eftersom jag påbörjat inläggshejsansvejsan så borde detta göra att jag enklare kan komma igång och om jag även sitter lite hemma så skulle även detta kunna göra att jag gör färdigt ett. 
 Gött väder idag! 
