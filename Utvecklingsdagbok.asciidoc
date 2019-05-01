@@ -14,3 +14,13 @@ Eftersom jag lite smått påbörjade post och inläggssytemet så fundera jag et
 Vad ska jag gö nästa gång? 
 Nästa gång ska jag göra inläggsposten och eventuellt, om jag har tid, upvote och downvote på inläggen. Eftersom jag påbörjat inläggshejsansvejsan så borde detta göra att jag enklare kan komma igång och om jag även sitter lite hemma så skulle även detta kunna göra att jag gör färdigt ett. 
 Gött väder idag! 
+
+2019-05-01
+Vad gick bra?
+Ändrade bara lite småsaker så nothing major. Nöjd dock med att jag fixade ett fel. 
+
+Vilka problem stötte jag på?
+Hade ett problem med validering vid registrering av användare där man ska skriva in två lösenord. Trodde att man skulle kunna slippa en IF sats om man sade i slimfilen att dessa skulle vara samma men det gick inte så valideringen hjälpte inte. Löste detta genom att säga att IF password1 == password2 så fortsätter man och den nya registreringen e fint fint. 
+
+Vad ska jag gö nästa gång? 
+Jadu
