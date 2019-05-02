@@ -24,3 +24,13 @@ Hade ett problem med validering vid registrering av användare där man ska skri
 
 Vad ska jag gö nästa gång? 
 Jadu
+
+2019-05-02
+Vad jag har gjort? 
+Påbörjade post systemet samt upvote systemet samtidgt, ingen bra idé dessvärre eftersom det är dumt att försöka gö två grejer samtidgt. 
+
+Vilka problem stötte jag på?
+Hade problem med welcome.slim sidan eftersom jag inte riktigt förankrat allt i koden så det sak jag lösa nästa gång / på lördag. Hade även lite problem med upvote system men det har i mångt och mycket med att själva post inte e riktigt done. 
+
+Vad ska jag gö nästa gång? 
+Göra färdigt posttysysmentwe och eventuellt göra färdigt upvoten vilket borde fungera ganska bra. 
