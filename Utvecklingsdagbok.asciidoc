@@ -34,3 +34,14 @@ Hade problem med welcome.slim sidan eftersom jag inte riktigt förankrat allt i 
 
 Vad ska jag gö nästa gång? 
 Göra färdigt posttysysmentwe och eventuellt göra färdigt upvoten vilket borde fungera ganska bra. 
+
+2019-05-06
+Vad jag har gjort? 
+Lite sen med att lämna in men hade mycket i helgen och förra veckan så hade inte tid helt enkelt att lämna in projektet och göra det klart. Har iaf gjort en hel jäkla del sen senast då jag hade glömt av att pusha och lägga in det i github eller va det nu heter. Har iafa gjort klart post så man kan redigera och ta bort och skriva vilket e gött. 
+
+Vilka problem stötte jag på?
+Hade problem med att jag hade skrivit ett kommatecken efter posts.upvote_counter vilket gjorde att ingenting fungerade då den därmed trodde att FROM var ett objekt som jag ville använda. Detta var ett pain i the a*s ett bra tag, säkert flera timmar och felsökte på nätet och i koden hur många gånger som helst tills jag äntligen hittade felet. 
+result = db.execute("SELECT posts.postID, posts.title, posts.text, posts.time, posts.userID, users.username, posts.upvote_counter FROM posts INNER JOIN users ON users.UserID = posts.userID WHERE posts.userID = ?", id)
+
+Vad ska jag gö nästa gång? 
+Eventuellt göra en komplettering för att höja mig och då kanske göra ett vote-system med postsens. 
