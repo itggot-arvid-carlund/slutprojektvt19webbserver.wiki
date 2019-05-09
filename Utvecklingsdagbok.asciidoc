@@ -45,3 +45,6 @@ result = db.execute("SELECT posts.postID, posts.title, posts.text, posts.time, p
 
 Vad ska jag gö nästa gång? 
 Eventuellt göra en komplettering för att höja mig och då kanske göra ett vote-system med postsens. 
+
+2019-05-09
+Gör gött, har dokumenterat med den nya dokumentations skiten så det ska jag gö färdigt nästa gång samt att fixa lite valideringar så man exempelvis icke kan skapa tomma posts, tomma användare osv osv. Snacka med Emil också så vet att detta e det du vill ha
